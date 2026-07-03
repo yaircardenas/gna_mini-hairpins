@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GNA Mini-Hairpins: detection and analysis of GNA-type mini-hairpin structures in DNA sequences"
+type: software
+version: 1.0.0
+date-released: "2026-07-03"
+license: MIT
+url: "https://github.com/yaircardenas/gna_mini-hairpins"
+repository-code: "https://github.com/yaircardenas/gna_mini-hairpins"
+abstract: "GNA Mini-Hairpins is a Python package and command-line tool for detecting and analyzing GNA-type mini-hairpin structures in DNA sequences from FASTA files."
+authors:
+  - given-names: Yair
+    family-names: Cardenas-Conejo
+    email: ycardenasco@secihti.mx
+    orcid: "https://orcid.org/0000-0002-0190-244X"
+    affiliation: "Centro Universitario de Investigaciones Biomedicas, Universidad de Colima - Secretaria de Ciencia, Humanidades, Tecnologia e Innovacion (Secihti), Gobierno de Mexico"
+keywords:
+  - bioinformatics
+  - DNA
+  - hairpin
+  - mini-hairpin
+  - GNA
+  - ViennaRNA

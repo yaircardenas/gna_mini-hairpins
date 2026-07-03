@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gna-mini-hairpins"
+version = "1.0.0"
+description = "GNA Mini-Hairpin Finder - Detect and analyze GNA-type mini-hairpin structures in DNA sequences"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "Yair Cardenas-Conejo", email = "ycardenasco@secihti.mx"}
+]
+keywords = ["bioinformatics", "hairpin", "RNA", "DNA", "structure", "ViennaRNA"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "biopython>=1.79",
+    "pandas>=1.5.0",
+    "numpy>=1.21.0",
+    "matplotlib>=3.5.0",
+    "seaborn>=0.12.0",
+    "wordcloud>=1.8.0",
+    "tqdm>=4.64.0",
+    "logomaker>=0.8",
+    "pyyaml>=6.0",
+    "ViennaRNA>=2.6.0",
+]
+
+[project.optional-dependencies]
+interactive = ["plotly>=5.10.0"]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "mypy>=1.0.0",
+]
+
+[project.scripts]
+gna-hairpins = "gna_hairpins.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yaircardenas/gna_mini-hairpins"
+Documentation = "https://github.com/yaircardenas/gna_mini-hairpins#readme"
+Repository = "https://github.com/yaircardenas/gna_mini-hairpins"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gna_hairpins*"]
+
+[tool.pytest.ini_options]
+testpaths = ["gna_hairpins/tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true

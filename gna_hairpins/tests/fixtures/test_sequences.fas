@@ -1,0 +1,16 @@
+>TestSeq1 Known hairpin CCGCAGCGG at position 10
+AAAAAAAAACCGCAGCGGTTTTTTTTTT
+>TestSeq2 Hairpin with GTA loop
+GGGGGCCGTAGCGGAAAAAAAAAAAAAAA
+>TestSeq3 Multiple potential hairpins
+ATCCGCAGCGGATTTTTCCGTAGCGGTTT
+>TestSeq4 Longer stem hairpin
+CCCCCGCAGCGGGGGAAAAAAAAAAAAA
+>TestSeq5 No stable hairpin (poly-A)
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+>TestSeq6 Short sequence with hairpin
+CCGCAGCGG
+>TestSeq7 Sequence with ambiguous bases
+ATCNGATCCCGCAGCGGTTTT
+>TestSeq8 Real-like begomovirus sequence fragment
+TAATATTACCCCCGCAGCGGGGGTATAATTAAATGCCCCCGTAGCGGGGGCATTT

@@ -1,0 +1,67 @@
+# GNA Hairpins Configuration File
+# ================================
+# This file contains all configurable parameters for the hairpin search.
+# Copy this file and modify as needed, then use with: --config your_config.yaml
+
+# Stem configuration
+stem:
+  min_size: 2              # Minimum stem length (nucleotides)
+  max_size: 10             # Maximum stem length (nucleotides)
+  allow_wobble: false      # Allow G-U/G-T wobble pairs in stem
+  max_mismatches: 0        # Maximum allowed mismatches in stem
+  require_closing_gc: true # Require C/G at the closing base pair position
+
+# Loop configuration
+# Supports IUPAC ambiguity codes: N=any, R=A/G, Y=C/T, etc.
+loop:
+  sequences:           # List of allowed loop sequences
+    - GNA              # GNA pattern (expands to GCA, GAA, GGA, GTA)
+  min_length: 3        # Minimum loop length
+  max_length: 3        # Maximum loop length
+
+# Thermodynamic parameters
+thermodynamics:
+  max_delta_g: -1.0    # Maximum delta G threshold (kcal/mol)
+  temperature: 37.0    # Temperature for folding calculations (Celsius)
+
+# Position filters
+position:
+  first_n: null        # Only search first N nucleotides (null = no limit)
+  last_n: null         # Only search last N nucleotides (null = no limit)
+  flank_size: 5        # Nucleotides to extract flanking each hairpin
+
+# Output settings
+output:
+  directory: hairpin_results  # Output directory name
+  formats:                    # Export formats to generate
+    - tsv
+    - bed
+    - gff3
+  generate_plots: true        # Whether to generate visualization plots
+  interactive_plots: false    # Whether to generate Plotly interactive plots
+  dpi: 300                    # Image resolution for static plots
+
+# Processing options
+workers: 1             # Number of parallel workers (1 = sequential)
+both_strands: false    # Search both forward and reverse complement strands
+verbose: false         # Enable verbose (debug) output
+quiet: false           # Suppress all output except errors
+
+# Example configurations for common use cases:
+#
+# Strict stability search:
+#   thermodynamics:
+#     max_delta_g: -5.0
+#
+# Allow wobble pairs:
+#   stem:
+#     allow_wobble: true
+#
+# Search only promoter region (first 500 nt):
+#   position:
+#     first_n: 500
+#
+# Fast parallel processing:
+#   workers: 4
+#   output:
+#     generate_plots: false
