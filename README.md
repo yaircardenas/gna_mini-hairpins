@@ -1,5 +1,7 @@
 # GNA Mini-Hairpins
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21178863.svg)](https://doi.org/10.5281/zenodo.21178863)
+
 GNA Mini-Hairpins is a Python package and command-line tool for detecting and
 analyzing GNA-type mini-hairpin structures in DNA sequences from FASTA files.
 It supports configurable stem lengths, loop patterns, thermodynamic filtering,
@@ -221,13 +223,12 @@ release and the associated article or repository:
   year         = {2026},
   version      = {1.0.0},
   publisher    = {Zenodo},
-  doi          = {TO_BE_ASSIGNED},
+  doi          = {10.5281/zenodo.21178863},
   url          = {https://github.com/yaircardenas/gna_mini-hairpins}
 }
 ```
 
-After creating the Zenodo archive, replace `TO_BE_ASSIGNED` with the DOI and
-update the repository metadata if needed.
+Zenodo archive: https://doi.org/10.5281/zenodo.21178863
 
 ## Zenodo Release Checklist
 

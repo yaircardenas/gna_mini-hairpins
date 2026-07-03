@@ -5,6 +5,7 @@ type: software
 version: 1.0.0
 date-released: "2026-07-03"
 license: MIT
+doi: 10.5281/zenodo.21178863
 url: "https://github.com/yaircardenas/gna_mini-hairpins"
 repository-code: "https://github.com/yaircardenas/gna_mini-hairpins"
 abstract: "GNA Mini-Hairpins is a Python package and command-line tool for detecting and analyzing GNA-type mini-hairpin structures in DNA sequences from FASTA files."
