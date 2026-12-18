@@ -211,6 +211,23 @@ pytest
 The tests cover CLI parsing, configuration loading, FASTA validation, hairpin
 search behavior, structure utilities, exporters, and new feature options.
 
+## Paper analysis code
+
+The directory [`paper_analysis/`](paper_analysis) contains the downstream analysis code for:
+
+> García-Rodríguez DA, Mendoza-Magaña DA, Velazquez-Cruz B, Centeno-Leija S, Rodríguez-Mejía JL,
+> Liñán-Rico A, Serrano-Posada H, Cárdenas-Conejo Y. *A GNA-loop mini-hairpin cis-element
+> conserved across begomoviruses contributes to efficient viral DNA accumulation and infectivity in
+> tomato yellow leaf curl virus.*
+
+It covers the codon-level conservation tests of the Rep ORF, the densitometry of the PAGE and
+nuclease assays, and the statistics of the infectivity assay and the absolute qPCR quantification.
+The input files are published with the paper and are not bundled with the code; see
+[`paper_analysis/README.md`](paper_analysis/README.md) for where each one comes from, the format
+each script expects, and the command and expected result of each analysis.
+
+Note that these analyses require more packages than the `gna_hairpins` tool itself.
+
 ## Citation
 
 If you use GNA Mini-Hairpins in a publication, please cite the archived Zenodo

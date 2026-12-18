@@ -1,0 +1,64 @@
+{
+  "title": "GNA Mini-Hairpins: detection tool and analysis code for the begomovirus CPS mini-hairpin study",
+  "upload_type": "software",
+  "version": "v1.1.0",
+  "language": "eng",
+  "license": "mit-license",
+  "description": "<p><strong>GNA Mini-Hairpins</strong> is a Python package and command-line tool for detecting and analyzing GNA-type mini-hairpin structures in DNA sequences from FASTA files. It supports configurable stem lengths, loop patterns, thermodynamic filtering, multiple output formats, plots, an HTML report, and parallel processing.</p><p>From v1.1.0 the repository also contains <code>paper_analysis/</code>, the downstream analysis code for:</p><p>García-Rodríguez DA, Mendoza-Magaña DA, Velazquez-Cruz B, Centeno-Leija S, Rodríguez-Mejía JL, Liñán-Rico A, Serrano-Posada H, Cárdenas-Conejo Y. <em>A GNA-loop mini-hairpin cis-element conserved across begomoviruses contributes to efficient viral DNA accumulation and infectivity in tomato yellow leaf curl virus.</em></p><p>That directory holds the codon-level conservation tests of the Rep ORF (Figure 3, Supplementary Table S6), the densitometry of the PAGE and nuclease assays (Figures 5 and 6, Supplementary Table S7), and the statistics of the <em>Nicotiana benthamiana</em> infectivity assay and the absolute qPCR quantification (Figures 7 and 8, Supplementary Table S8). Each script is standalone and takes its input files as arguments; the input files are not bundled with the code, and <code>paper_analysis/README.md</code> documents where each one is published, the format each script expects, and the expected result of every analysis.</p><p>Code is MIT licensed. The sequences analysed are public GenBank records, listed with their accessions in Supplementary Table S1 of the paper.</p><p>Funded by SECIHTI (Secretaría de Ciencia, Humanidades, Tecnología e Innovación, Gobierno de México), grant CBF-2025-G-902.</p>",
+  "creators": [
+    {
+      "name": "Cárdenas-Conejo, Yair",
+      "affiliation": "Universidad de Colima",
+      "orcid": "0000-0002-0190-244X"
+    },
+    {
+      "name": "García-Rodríguez, Daniel Alejandro",
+      "affiliation": "Universidad de Colima"
+    },
+    {
+      "name": "Mendoza-Magaña, Daniel Alejandro",
+      "affiliation": "Universidad de Colima"
+    },
+    {
+      "name": "Velazquez-Cruz, Beatriz",
+      "affiliation": "Universidad de Colima"
+    },
+    {
+      "name": "Centeno-Leija, Sara",
+      "affiliation": "Universidad de Colima"
+    },
+    {
+      "name": "Rodríguez-Mejía, José Luis",
+      "affiliation": "Universidad de Colima"
+    },
+    {
+      "name": "Liñán-Rico, Andrómeda",
+      "affiliation": "Universidad de Colima"
+    },
+    {
+      "name": "Serrano-Posada, Hugo",
+      "affiliation": "Universidad de Colima"
+    }
+  ],
+  "keywords": [
+    "bioinformatics",
+    "DNA",
+    "hairpin",
+    "mini-hairpin",
+    "GNA",
+    "ViennaRNA",
+    "begomovirus",
+    "geminivirus",
+    "cis-element",
+    "TYLCV",
+    "DNA secondary structure"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yaircardenas/gna_mini-hairpins/tree/v1.1.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
