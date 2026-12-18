@@ -1,6 +1,6 @@
 # GNA Mini-Hairpins
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21178863.svg)](https://doi.org/10.5281/zenodo.21178863)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21178862.svg)](https://doi.org/10.5281/zenodo.21178862)
 
 GNA Mini-Hairpins is a Python package and command-line tool for detecting and
 analyzing GNA-type mini-hairpin structures in DNA sequences from FASTA files.
